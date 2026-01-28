@@ -1,0 +1,386 @@
+{
+  "codigo": "SIS",
+  "nombre": "Ingeniería de Sistemas",
+  "sede": "Cochabamba",
+  "total_semestres": 9,
+  "materias": [
+    {
+      "codigo": "SIS-101",
+      "nombre": "Estructuras Discretas",
+      "semestre_sugerido": 1,
+      "creditos": 4,
+      "prerequisitos": []
+    },
+    {
+      "codigo": "SIS-102",
+      "nombre": "Fundamentos de Matemáticas",
+      "semestre_sugerido": 1,
+      "creditos": 4,
+      "prerequisitos": []
+    },
+    {
+      "codigo": "SIS-103",
+      "nombre": "Hardware y Software",
+      "semestre_sugerido": 1,
+      "creditos": 4,
+      "prerequisitos": []
+    },
+    {
+      "codigo": "SIS-104",
+      "nombre": "Programación Básica",
+      "semestre_sugerido": 1,
+      "creditos": 4,
+      "prerequisitos": []
+    },
+    {
+      "codigo": "SIS-105",
+      "nombre": "Técnicas de Investigación",
+      "semestre_sugerido": 1,
+      "creditos": 3,
+      "prerequisitos": []
+    },
+    {
+      "codigo": "SIS-106",
+      "nombre": "Inglés I",
+      "semestre_sugerido": 1,
+      "creditos": 3,
+      "prerequisitos": []
+    },
+    {
+      "codigo": "SIS-201",
+      "nombre": "Álgebra Lineal",
+      "semestre_sugerido": 2,
+      "creditos": 4,
+      "prerequisitos": ["SIS-102"]
+    },
+    {
+      "codigo": "SIS-202",
+      "nombre": "Sistemas Digitales I",
+      "semestre_sugerido": 2,
+      "creditos": 4,
+      "prerequisitos": ["SIS-103"]
+    },
+    {
+      "codigo": "SIS-203",
+      "nombre": "Física I",
+      "semestre_sugerido": 2,
+      "creditos": 4,
+      "prerequisitos": ["SIS-102"]
+    },
+    {
+      "codigo": "SIS-204",
+      "nombre": "Programación I",
+      "semestre_sugerido": 2,
+      "creditos": 4,
+      "prerequisitos": ["SIS-104"]
+    },
+    {
+      "codigo": "SIS-205",
+      "nombre": "Sistemas Operativos I",
+      "semestre_sugerido": 2,
+      "creditos": 4,
+      "prerequisitos": ["SIS-103"]
+    },
+    {
+      "codigo": "SIS-206",
+      "nombre": "Deontología y Prosocialidad",
+      "semestre_sugerido": 2,
+      "creditos": 3,
+      "prerequisitos": []
+    },
+    {
+      "codigo": "SIS-301",
+      "nombre": "Cálculo I",
+      "semestre_sugerido": 3,
+      "creditos": 4,
+      "prerequisitos": ["SIS-201"]
+    },
+    {
+      "codigo": "SIS-302",
+      "nombre": "Sistemas Digitales II",
+      "semestre_sugerido": 3,
+      "creditos": 4,
+      "prerequisitos": ["SIS-202"]
+    },
+    {
+      "codigo": "SIS-303",
+      "nombre": "Investigación Operativa I",
+      "semestre_sugerido": 3,
+      "creditos": 4,
+      "prerequisitos": ["SIS-201"]
+    },
+    {
+      "codigo": "SIS-304",
+      "nombre": "Programación II",
+      "semestre_sugerido": 3,
+      "creditos": 4,
+      "prerequisitos": ["SIS-204"]
+    },
+    {
+      "codigo": "SIS-305",
+      "nombre": "Taller Sistemas Operativos I",
+      "semestre_sugerido": 3,
+      "creditos": 3,
+      "prerequisitos": ["SIS-205"]
+    },
+    {
+      "codigo": "SIS-306",
+      "nombre": "Inglés II",
+      "semestre_sugerido": 3,
+      "creditos": 3,
+      "prerequisitos": ["SIS-106"]
+    },
+    {
+      "codigo": "SIS-401",
+      "nombre": "Contabilidad Empresarial I",
+      "semestre_sugerido": 4,
+      "creditos": 4,
+      "prerequisitos": []
+    },
+    {
+      "codigo": "SIS-402",
+      "nombre": "Diseño Web I",
+      "semestre_sugerido": 4,
+      "creditos": 4,
+      "prerequisitos": ["SIS-304"]
+    },
+    {
+      "codigo": "SIS-403",
+      "nombre": "Programación III",
+      "semestre_sugerido": 4,
+      "creditos": 4,
+      "prerequisitos": ["SIS-304"]
+    },
+    {
+      "codigo": "SIS-404",
+      "nombre": "Base de Datos I",
+      "semestre_sugerido": 4,
+      "creditos": 4,
+      "prerequisitos": ["SIS-304"]
+    },
+    {
+      "codigo": "SIS-405",
+      "nombre": "Redes I",
+      "semestre_sugerido": 4,
+      "creditos": 4,
+      "prerequisitos": ["SIS-205"]
+    },
+    {
+      "codigo": "SIS-406",
+      "nombre": "Estadística Descriptiva",
+      "semestre_sugerido": 4,
+      "creditos": 4,
+      "prerequisitos": ["SIS-301"]
+    },
+    {
+      "codigo": "SIS-501",
+      "nombre": "Programación Web I",
+      "semestre_sugerido": 5,
+      "creditos": 4,
+      "prerequisitos": ["SIS-402"]
+    },
+    {
+      "codigo": "SIS-502",
+      "nombre": "Desarrollo de Sistemas I",
+      "semestre_sugerido": 5,
+      "creditos": 4,
+      "prerequisitos": ["SIS-403", "SIS-404"]
+    },
+    {
+      "codigo": "SIS-503",
+      "nombre": "Estructuras de Datos",
+      "semestre_sugerido": 5,
+      "creditos": 4,
+      "prerequisitos": ["SIS-403"]
+    },
+    {
+      "codigo": "SIS-504",
+      "nombre": "Base de Datos II",
+      "semestre_sugerido": 5,
+      "creditos": 4,
+      "prerequisitos": ["SIS-404"]
+    },
+    {
+      "codigo": "SIS-505",
+      "nombre": "Sistemas Operativos II",
+      "semestre_sugerido": 5,
+      "creditos": 4,
+      "prerequisitos": ["SIS-305"]
+    },
+    {
+      "codigo": "SIS-506",
+      "nombre": "Estadística Inferencial",
+      "semestre_sugerido": 5,
+      "creditos": 4,
+      "prerequisitos": ["SIS-406"]
+    },
+    {
+      "codigo": "SIS-601",
+      "nombre": "Programación Web II",
+      "semestre_sugerido": 6,
+      "creditos": 4,
+      "prerequisitos": ["SIS-501"]
+    },
+    {
+      "codigo": "SIS-602",
+      "nombre": "Tecnología Web I",
+      "semestre_sugerido": 6,
+      "creditos": 4,
+      "prerequisitos": ["SIS-501"]
+    },
+    {
+      "codigo": "SIS-603",
+      "nombre": "Administración de Base de Datos I",
+      "semestre_sugerido": 6,
+      "creditos": 4,
+      "prerequisitos": ["SIS-504"]
+    },
+    {
+      "codigo": "SIS-604",
+      "nombre": "Sistemas de Información I",
+      "semestre_sugerido": 6,
+      "creditos": 4,
+      "prerequisitos": ["SIS-502"]
+    },
+    {
+      "codigo": "SIS-605",
+      "nombre": "Diseño Web II",
+      "semestre_sugerido": 6,
+      "creditos": 4,
+      "prerequisitos": ["SIS-402"]
+    },
+    {
+      "codigo": "SIS-606",
+      "nombre": "Redes II",
+      "semestre_sugerido": 6,
+      "creditos": 4,
+      "prerequisitos": ["SIS-405"]
+    },
+    {
+      "codigo": "SIS-701",
+      "nombre": "Inteligencia Artificial I",
+      "semestre_sugerido": 7,
+      "creditos": 4,
+      "prerequisitos": ["SIS-503", "SIS-506"]
+    },
+    {
+      "codigo": "SIS-702",
+      "nombre": "Desarrollo de Sistemas II",
+      "semestre_sugerido": 7,
+      "creditos": 4,
+      "prerequisitos": ["SIS-502"]
+    },
+    {
+      "codigo": "SIS-703",
+      "nombre": "Sistemas de Información II",
+      "semestre_sugerido": 7,
+      "creditos": 4,
+      "prerequisitos": ["SIS-604"]
+    },
+    {
+      "codigo": "SIS-704",
+      "nombre": "Programación IV",
+      "semestre_sugerido": 7,
+      "creditos": 4,
+      "prerequisitos": ["SIS-503"]
+    },
+    {
+      "codigo": "SIS-705",
+      "nombre": "Tecnología Web II",
+      "semestre_sugerido": 7,
+      "creditos": 4,
+      "prerequisitos": ["SIS-602"]
+    },
+    {
+      "codigo": "SIS-706",
+      "nombre": "Electiva I",
+      "semestre_sugerido": 7,
+      "creditos": 3,
+      "prerequisitos": []
+    },
+    {
+      "codigo": "SIS-801",
+      "nombre": "Aplicaciones Móviles I",
+      "semestre_sugerido": 8,
+      "creditos": 4,
+      "prerequisitos": ["SIS-601", "SIS-704"]
+    },
+    {
+      "codigo": "SIS-802",
+      "nombre": "Ingeniería de Software I",
+      "semestre_sugerido": 8,
+      "creditos": 4,
+      "prerequisitos": ["SIS-702"]
+    },
+    {
+      "codigo": "SIS-803",
+      "nombre": "Sistemas de Información III",
+      "semestre_sugerido": 8,
+      "creditos": 4,
+      "prerequisitos": ["SIS-703"]
+    },
+    {
+      "codigo": "SIS-804",
+      "nombre": "Tecnología de Base de Datos I",
+      "semestre_sugerido": 8,
+      "creditos": 4,
+      "prerequisitos": ["SIS-603"]
+    },
+    {
+      "codigo": "SIS-805",
+      "nombre": "Seguridad de la Información I",
+      "semestre_sugerido": 8,
+      "creditos": 4,
+      "prerequisitos": ["SIS-606"]
+    },
+    {
+      "codigo": "SIS-806",
+      "nombre": "Electiva II",
+      "semestre_sugerido": 8,
+      "creditos": 3,
+      "prerequisitos": []
+    },
+    {
+      "codigo": "SIS-901",
+      "nombre": "Auditoría de Sistemas I",
+      "semestre_sugerido": 9,
+      "creditos": 4,
+      "prerequisitos": ["SIS-802", "SIS-805"]
+    },
+    {
+      "codigo": "SIS-902",
+      "nombre": "Business Intelligence",
+      "semestre_sugerido": 9,
+      "creditos": 4,
+      "prerequisitos": ["SIS-701", "SIS-804"]
+    },
+    {
+      "codigo": "SIS-903",
+      "nombre": "Ingeniería de Software II",
+      "semestre_sugerido": 9,
+      "creditos": 4,
+      "prerequisitos": ["SIS-802"]
+    },
+    {
+      "codigo": "SIS-904",
+      "nombre": "Emprendedurismo",
+      "semestre_sugerido": 9,
+      "creditos": 3,
+      "prerequisitos": ["SIS-401"]
+    },
+    {
+      "codigo": "SIS-905",
+      "nombre": "Electiva III",
+      "semestre_sugerido": 9,
+      "creditos": 3,
+      "prerequisitos": []
+    },
+    {
+      "codigo": "SIS-906",
+      "nombre": "Electiva IV",
+      "semestre_sugerido": 9,
+      "creditos": 3,
+      "prerequisitos": []
+    }
+  ]
+}
